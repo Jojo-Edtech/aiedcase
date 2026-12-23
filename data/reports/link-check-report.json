@@ -1,72 +1,135 @@
 {
-  "run_date": "2026-12-22",
+  "run_date": "2026-12-23",
   "checked_urls": 120,
-  "total_urls": 508,
+  "total_urls": 516,
   "counts": {
+    "ok": 88,
     "error": 12,
     "broken": 1,
-    "blocked": 19,
-    "ok": 88
+    "blocked": 19
   },
   "results": [
     {
-      "url": "https://ai4k12.org/",
+      "url": "https://ai4k12.org/craft-classroom-ready-resources-about-ai-for-teaching",
       "link_status": "ok",
       "http_status": 200,
       "redirect_url": "",
       "verified": true
     },
     {
-      "url": "https://ai4k12.org/ai-for-education",
+      "url": "https://ai4k12.org/genai-chatbot-prompt-library-for-educators",
       "link_status": "ok",
       "http_status": 200,
       "redirect_url": "",
       "verified": true
     },
     {
-      "url": "https://ai4k12.org/analog-inspiration",
+      "url": "https://ai4k12.org/gridworld-reinforcement-learning",
       "link_status": "ok",
       "http_status": 200,
       "redirect_url": "",
       "verified": true
     },
     {
-      "url": "https://arxiv.org/abs/2208.12637",
+      "url": "https://ai4k12.org/national-ai-literacy-day",
+      "link_status": "ok",
+      "http_status": 200,
+      "redirect_url": "",
+      "verified": true
+    },
+    {
+      "url": "https://ai4k12.org/presidential-artificial-intelligence-challenge",
+      "link_status": "ok",
+      "http_status": 200,
+      "redirect_url": "",
+      "verified": true
+    },
+    {
+      "url": "https://ai4k12.org/resources/list-of-resources",
+      "link_status": "ok",
+      "http_status": 200,
+      "redirect_url": "",
+      "verified": true
+    },
+    {
+      "url": "https://ai4k12.org/teaching-ai-starting-in-prek-2-vicky-sedgwick",
+      "link_status": "ok",
+      "http_status": 200,
+      "redirect_url": "",
+      "verified": true
+    },
+    {
+      "url": "https://arxiv.org/abs/2305.01185",
       "link_status": "ok",
       "http_status": 206,
       "redirect_url": "",
       "verified": true
     },
     {
-      "url": "https://arxiv.org/abs/2304.11276",
+      "url": "https://arxiv.org/abs/2308.04309",
       "link_status": "ok",
       "http_status": 206,
       "redirect_url": "",
       "verified": true
     },
     {
-      "url": "https://arxiv.org/abs/2412.14732",
+      "url": "https://arxiv.org/abs/2309.12337",
       "link_status": "ok",
       "http_status": 206,
       "redirect_url": "",
       "verified": true
     },
     {
-      "url": "https://arxiv.org/abs/2412.17243",
+      "url": "https://arxiv.org/abs/2312.04839",
       "link_status": "ok",
       "http_status": 206,
       "redirect_url": "",
       "verified": true
     },
     {
-      "url": "https://arxiv.org/abs/2501.06527",
+      "url": "https://arxiv.org/abs/2402.04975",
       "link_status": "ok",
       "http_status": 206,
       "redirect_url": "",
       "verified": true
     },
     {
-      "url": "https://arxiv.org/abs/2503.00079",
+      "url": "https://arxiv.org/abs/2404.03486",
+      "link_status": "ok",
+      "http_status": 206,
+      "redirect_url": "",
+      "verified": true
+    },
+    {
+      "url": "https://arxiv.org/abs/2405.01561",
+      "link_status": "ok",
+      "http_status": 206,
+      "redirect_url": "",
+      "verified": true
+    },
+    {
+      "url": "https://arxiv.org/abs/2407.00305",
+      "link_status": "ok",
+      "http_status": 206,
+      "redirect_url": "",
+      "verified": true
+    },
+    {
+      "url": "https://arxiv.org/abs/2407.11983",
+      "link_status": "ok",
+      "http_status": 206,
+      "redirect_url": "",
+      "verified": true
+    },
+    {
+      "url": "https://arxiv.org/abs/2409.05176",
+      "link_status": "ok",
+      "http_status": 206,
+      "redirect_url": "",
+      "verified": true
+    },
+    {
+      "url": "https://arxiv.org/abs/2503.22967",
       "link_status": "ok",
       "http_status": 206,
       "redirect_url": "",
@@ -115,238 +178,126 @@
       "verified": false
     },
     {
-      "url": "https://blog.google/products-and-platforms/products/education/ai-products-controls",
+      "url": "https://blog.google/products-and-platforms/products/education/ai-learning-era-2026",
       "link_status": "ok",
       "http_status": 200,
       "redirect_url": "",
       "verified": true
     },
     {
-      "url": "https://blog.google/products-and-platforms/products/education/ai-quests-polar-peaks",
+      "url": "https://blog.google/products-and-platforms/products/education/ai-learning-era-updates-2026",
       "link_status": "ok",
       "http_status": 200,
       "redirect_url": "",
       "verified": true
     },
     {
-      "url": "https://blog.google/products-and-platforms/products/education/catholic-school-ai-literacy",
+      "url": "https://blog.google/products-and-platforms/products/education/google-ai-educator-series-global-expansion-november-2026",
       "link_status": "ok",
       "http_status": 200,
       "redirect_url": "",
       "verified": true
     },
     {
-      "url": "https://blog.google/products-and-platforms/products/education/collection-iste-june-2026",
+      "url": "https://blog.google/products-and-platforms/products/education/iste-2026-educator-updates",
       "link_status": "ok",
       "http_status": 200,
       "redirect_url": "",
       "verified": true
     },
     {
-      "url": "https://blog.google/products-and-platforms/products/education/college-credit-ai-educator-series",
+      "url": "https://blog.google/products-and-platforms/products/education/iste-students-2026",
       "link_status": "ok",
       "http_status": 200,
       "redirect_url": "",
       "verified": true
     },
     {
-      "url": "https://blog.google/products-and-platforms/products/education/digital-promise",
+      "url": "https://blog.google/products-and-platforms/products/education/khan-academy-back-to-school",
       "link_status": "ok",
       "http_status": 200,
       "redirect_url": "",
       "verified": true
     },
     {
-      "url": "https://blog.google/products-and-platforms/products/education/future-learning-ai-era",
+      "url": "https://blog.google/products-and-platforms/products/education/measuring-the-impact-of-ai-on-teaching-and-learning",
       "link_status": "ok",
       "http_status": 200,
       "redirect_url": "",
       "verified": true
     },
     {
-      "url": "https://blog.google/products-and-platforms/products/education/google-ai-accelerator",
+      "url": "https://blog.google/products-and-platforms/products/education/nyc-ai-summit",
       "link_status": "ok",
       "http_status": 200,
       "redirect_url": "",
       "verified": true
     },
     {
-      "url": "https://blog.google/products-and-platforms/products/education/higher-education-gemini-notebooklm",
+      "url": "https://blogs.microsoft.com/blog/2026/09/16/microsofts-commitment-for-ai-in-education",
+      "link_status": "ok",
+      "http_status": 206,
+      "redirect_url": "",
+      "verified": true
+    },
+    {
+      "url": "https://businessinsider.com/ai-is-handing-control-of-knowledge-to-big-tech-professor-2025-10",
+      "link_status": "ok",
+      "http_status": 206,
+      "redirect_url": "",
+      "verified": true
+    },
+    {
+      "url": "https://businessinsider.com/teacher-ai-chatgpt-classroom-cheating-essays-2024-11",
+      "link_status": "ok",
+      "http_status": 206,
+      "redirect_url": "",
+      "verified": true
+    },
+    {
+      "url": "https://edsurge.com/news/does-an-ai-pause-protect-students-or-leave-some-behind",
       "link_status": "ok",
       "http_status": 200,
       "redirect_url": "",
       "verified": true
     },
     {
-      "url": "https://blog.google/products-and-platforms/products/education/missouri-state-education-partnership",
+      "url": "https://edsurge.com/news/study-edtech-is-rushing-ai-integration-before-proving-it-works",
       "link_status": "ok",
       "http_status": 200,
       "redirect_url": "",
       "verified": true
     },
     {
-      "url": "https://blog.google/products-and-platforms/products/education/new-ai-educator-trainings-september-2026",
+      "url": "https://edsurge.com/news/survey-most-parents-want-students-to-use-ai-in-school-with-strong-safeguards",
       "link_status": "ok",
       "http_status": 200,
       "redirect_url": "",
       "verified": true
     },
     {
-      "url": "https://edsurge.com/news/ai-can-explain-the-framework-what-can-your-pd-provider-add",
+      "url": "https://edsurge.com/news/want-students-to-think-with-ai-raise-the-stakes",
       "link_status": "ok",
       "http_status": 200,
       "redirect_url": "",
       "verified": true
     },
     {
-      "url": "https://edsurge.com/news/ai-can-help-one-of-k-12s-biggest-challenges-middle-school-reading",
+      "url": "https://edsurge.com/news/what-playgrounds-can-teach-us-about-ai-in-schools",
       "link_status": "ok",
       "http_status": 200,
       "redirect_url": "",
       "verified": true
     },
     {
-      "url": "https://edsurge.com/news/ai-elections-and-the-making-of-an-informed-electorate",
+      "url": "https://edsurge.com/news/who-is-building-the-ai-foundation-for-k-12-classrooms",
       "link_status": "ok",
       "http_status": 200,
       "redirect_url": "",
       "verified": true
     },
     {
-      "url": "https://edsurge.com/news/ai-videos-are-warping-early-learning-teachers-say-heres-how-theyre-responding",
-      "link_status": "ok",
-      "http_status": 200,
-      "redirect_url": "",
-      "verified": true
-    },
-    {
-      "url": "https://edsurge.com/news/google-reverses-course-and-will-allow-schools-to-separate-ai-from-search",
-      "link_status": "ok",
-      "http_status": 200,
-      "redirect_url": "",
-      "verified": true
-    },
-    {
-      "url": "https://edsurge.com/news/how-ai-is-breaking-the-way-we-reward-high-achieving-students",
-      "link_status": "ok",
-      "http_status": 200,
-      "redirect_url": "",
-      "verified": true
-    },
-    {
-      "url": "https://edsurge.com/news/international-society-for-transforming-education-expands-its-ai-ready-graduate-framework",
-      "link_status": "ok",
-      "http_status": 200,
-      "redirect_url": "",
-      "verified": true
-    },
-    {
-      "url": "https://edsurge.com/news/new-york-and-los-angeles-ban-student-facing-ai-for-now-should-other-schools-follow",
-      "link_status": "ok",
-      "http_status": 200,
-      "redirect_url": "",
-      "verified": true
-    },
-    {
-      "url": "https://edsurge.com/news/parents-are-bringing-ai-to-the-iep-meeting-heres-how-teachers-should-respond",
-      "link_status": "ok",
-      "http_status": 200,
-      "redirect_url": "",
-      "verified": true
-    },
-    {
-      "url": "https://edsurge.com/news/parents-who-distrust-ai-in-classrooms-have-a-point-heres-the-bar-edtech-should-clear",
-      "link_status": "ok",
-      "http_status": 200,
-      "redirect_url": "",
-      "verified": true
-    },
-    {
-      "url": "https://edsurge.com/news/pause-ai-in-schools-but-not-before-you-do-this-first",
-      "link_status": "ok",
-      "http_status": 200,
-      "redirect_url": "",
-      "verified": true
-    },
-    {
-      "url": "https://edsurge.com/news/podcast-what-is-the-ai-cheating-panic-really-about",
-      "link_status": "ok",
-      "http_status": 200,
-      "redirect_url": "",
-      "verified": true
-    },
-    {
-      "url": "https://edsurge.com/news/pressure-mounts-on-google-to-allow-schools-to-opt-out-of-ai-features",
-      "link_status": "ok",
-      "http_status": 200,
-      "redirect_url": "",
-      "verified": true
-    },
-    {
-      "url": "https://edsurge.com/news/protecting-the-student-mind-in-the-age-of-ai",
-      "link_status": "ok",
-      "http_status": 200,
-      "redirect_url": "",
-      "verified": true
-    },
-    {
-      "url": "https://edsurge.com/news/student-artists-wrestle-with-ais-promise-and-peril",
-      "link_status": "ok",
-      "http_status": 200,
-      "redirect_url": "",
-      "verified": true
-    },
-    {
-      "url": "https://edsurge.com/news/teachers-forge-ahead-on-integrating-ai",
-      "link_status": "ok",
-      "http_status": 200,
-      "redirect_url": "",
-      "verified": true
-    },
-    {
-      "url": "https://edsurge.com/news/teaching-ai-with-empathy-and-an-eye-on-the-future",
-      "link_status": "ok",
-      "http_status": 200,
-      "redirect_url": "",
-      "verified": true
-    },
-    {
-      "url": "https://edsurge.com/news/the-k-12-silo-wont-survive-ai-but-our-relationships-might",
-      "link_status": "ok",
-      "http_status": 200,
-      "redirect_url": "",
-      "verified": true
-    },
-    {
-      "url": "https://edsurge.com/news/we-must-stop-using-ai-to-level-down-our-students",
-      "link_status": "ok",
-      "http_status": 200,
-      "redirect_url": "",
-      "verified": true
-    },
-    {
-      "url": "https://edsurge.com/news/what-ai-cant-measure-building-belonging-in-a-new-kind-of-school",
-      "link_status": "ok",
-      "http_status": 200,
-      "redirect_url": "",
-      "verified": true
-    },
-    {
-      "url": "https://edsurge.com/news/what-does-ai-cost-when-we-skip-the-work",
-      "link_status": "ok",
-      "http_status": 200,
-      "redirect_url": "",
-      "verified": true
-    },
-    {
-      "url": "https://edsurge.com/news/what-is-ai-actually-costing-schools",
-      "link_status": "ok",
-      "http_status": 200,
-      "redirect_url": "",
-      "verified": true
-    },
-    {
-      "url": "https://edsurge.com/news/what-yellowstone-rwanda-and-ai-taught-me-about-change",
+      "url": "https://edsurge.com/news/why-ai-made-me-a-better-principal",
       "link_status": "ok",
       "http_status": 200,
       "redirect_url": "",
@@ -461,184 +412,86 @@
       "verified": false
     },
     {
-      "url": "https://eschoolnews.com/featured/2026/12/11/visual-literacy-is-a-core-reading-strategy-in-the-age-of-ai",
+      "url": "https://eschoolnews.com/digital-learning/2026/10/23/ai-is-stealing-students-ability-to-think-critically-journalism-101-may-be-an-antidote",
       "link_status": "ok",
       "http_status": 200,
       "redirect_url": "",
       "verified": true
     },
     {
-      "url": "https://facultyfocus.com/articles/educational-assessment/students-using-ai-too-much-let-them-design-the-assignment-instead",
-      "link_status": "ok",
-      "http_status": 200,
-      "redirect_url": "",
-      "verified": true
-    },
-    {
-      "url": "https://facultyfocus.com/articles/effective-teaching-strategies/should-we-go-back-to-pen-and-paper-writing-assignments-in-the-age-of-ai",
-      "link_status": "ok",
-      "http_status": 200,
-      "redirect_url": "",
-      "verified": true
-    },
-    {
-      "url": "https://hk01.com/%E6%95%99%E8%82%B2%E7%99%BC%E5%B1%95/60314379/ai-x-steam-01-%E8%B3%87%E6%B7%B1%E6%95%99%E5%B8%AB%E5%88%86%E4%BA%ABai%E7%94%9F%E6%88%90%E6%95%99%E5%AD%B8app-%E8%B7%A8%E5%AD%B8%E7%A7%91%E8%9E%8D%E5%85%A5%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD",
+      "url": "https://eschoolnews.com/digital-learning/2026/12/17/student-use-ai-learning-skills",
       "link_status": "ok",
       "http_status": 206,
       "redirect_url": "",
       "verified": true
     },
     {
-      "url": "https://hk01.com/%E6%95%99%E8%82%B2%E7%99%BC%E5%B1%95/60314384/ai-x-steam-01-%E6%96%B0%E6%B2%B9%E5%A4%A9%E6%8E%A8%E7%A8%8B%E5%BC%8F%E5%8A%A9%E9%95%B7%E8%80%85%E5%9B%9E%E6%94%B6%E9%9B%9C%E7%89%A9-%E7%A4%BE%E5%8D%80%E9%97%9C%E6%87%B7%E8%B3%BD%E9%81%93%E5%A5%AA%E5%86%A0",
+      "url": "https://eschoolnews.com/digital-learning/2026/12/22/heres-a-new-need-to-know-for-the-ai-classroom",
       "link_status": "ok",
       "http_status": 206,
       "redirect_url": "",
       "verified": true
     },
     {
-      "url": "https://hk01.com/%E6%95%99%E8%82%B2%E7%99%BC%E5%B1%95/60314385/ai-x-steam-01-%E5%A5%B3%E6%8B%94%E6%8E%A8%E5%A4%A5%E4%BC%B4%E8%81%8A%E5%A4%A9%E7%A8%8B%E5%BC%8F-%E5%A5%AA%E7%A4%BE%E5%8D%80%E9%97%9C%E6%87%B7%E8%B3%BD%E9%81%93%E4%B8%AD%E5%AD%B8%E7%B5%84%E5%86%A0%E8%BB%8D",
-      "link_status": "ok",
-      "http_status": 206,
-      "redirect_url": "",
-      "verified": true
-    },
-    {
-      "url": "https://hk01.com/%E6%95%99%E8%82%B2%E7%99%BC%E5%B1%95/60314387/ai-x-steam-01-%E8%81%96%E4%BF%9D%E7%BE%85%E7%94%B7%E5%A5%B3%E4%B8%AD%E5%AD%B8%E6%86%91ai%E5%BB%9A%E9%A4%98%E8%AD%98%E5%88%A5%E7%B3%BB%E7%B5%B1%E5%A5%AA%E8%AD%9A%E4%BB%94%E8%B3%BD%E9%81%93%E5%86%A0%E8%BB%8D",
-      "link_status": "ok",
-      "http_status": 206,
-      "redirect_url": "",
-      "verified": true
-    },
-    {
-      "url": "https://hk01.com/%E6%95%99%E8%82%B2%E7%99%BC%E5%B1%95/60314388/ai-x-steam-01-%E6%B8%AF%E5%A4%A7%E5%90%8C%E5%AD%B8%E6%9C%83%E6%9B%B8%E9%99%A2%E9%87%8D%E6%85%B6%E7%81%AB%E9%8D%8B%E9%81%8A%E6%88%B2%E5%A5%AAre-learn%E8%B3%BD%E9%81%93%E5%86%A0%E8%BB%8D",
-      "link_status": "ok",
-      "http_status": 206,
-      "redirect_url": "",
-      "verified": true
-    },
-    {
-      "url": "https://hk01.com/%E6%95%99%E8%82%B2%E7%99%BC%E5%B1%95/60314389/ai-steam-01-%E6%95%99%E5%B8%AB%E5%8D%93%E8%B6%8A-ai-%E6%87%89%E7%94%A8%E7%8D%8E-%E5%A6%99%E6%B3%95%E5%AF%BA%E5%8A%89%E9%87%91%E9%BE%8D%E4%B8%AD%E5%AD%B8%E6%95%99%E6%A1%88%E7%A8%B1%E5%86%A0",
-      "link_status": "ok",
-      "http_status": 206,
-      "redirect_url": "",
-      "verified": true
-    },
-    {
-      "url": "https://houstonchronicle.com/news/houston-texas/education/hisd/article/hisd-ai-prof-jim-inc-19958093.php",
+      "url": "https://facultyfocus.com/articles/philosophy-of-teaching/ai-in-teaching-what-the-science-of-learning-already-tells-us",
       "link_status": "ok",
       "http_status": 200,
       "redirect_url": "",
       "verified": true
     },
     {
-      "url": "https://insidehighered.com/news/faculty/2026/10/15/universities-have-gone-ai-philosopher-hiring-spree",
+      "url": "https://insidehighered.com/news/quick-takes/2026/09/16/survey-ais-perceived-effect-human-connection-thinking",
       "link_status": "ok",
       "http_status": 200,
       "redirect_url": "",
       "verified": true
     },
     {
-      "url": "https://insidehighered.com/news/faculty/learning-assessment/2026/07/08/brown-professor-suspects-most-his-class-used-ai-cheat",
+      "url": "https://insidehighered.com/news/quick-takes/2026/09/16/texas-lt-gov-features-3-texas-universities-ai-ad",
       "link_status": "ok",
       "http_status": 200,
       "redirect_url": "",
       "verified": true
     },
     {
-      "url": "https://insidehighered.com/news/faculty/learning-assessment/2026/08/27/study-ai-tends-mark-students-essays-higher-humans",
+      "url": "https://insidehighered.com/news/quick-takes/2026/10/27/stanford-removes-another-ai-image",
       "link_status": "ok",
       "http_status": 200,
       "redirect_url": "",
       "verified": true
     },
     {
-      "url": "https://insidehighered.com/news/faculty/teaching/2026/08/20/ai-requirements-and-courses-colleges-eye-ai-fluency",
+      "url": "https://insidehighered.com/news/tech-innovation/artificial-intelligence/2026/12/18/professor-discusses-ai-agent-passed-her",
       "link_status": "ok",
       "http_status": 200,
       "redirect_url": "",
       "verified": true
     },
     {
-      "url": "https://insidehighered.com/news/governance/executive-leadership/2026/09/29/dartmouth-provosts-ai-dependency-sparks-backlash",
+      "url": "https://insidehighered.com/news/tech-innovation/teaching-learning/2026/09/24/silicon-valley-ai-academy-seeks-main-character",
       "link_status": "ok",
       "http_status": 200,
       "redirect_url": "",
       "verified": true
     },
     {
-      "url": "https://insidehighered.com/news/quick-takes/2026/08/06/key-podcast-how-ai-can-help-researchers-fail",
+      "url": "https://insidehighered.com/opinion/columns/just-visiting/2026/09/24/dartmouths-provost-has-stopped-writing",
       "link_status": "ok",
       "http_status": 200,
       "redirect_url": "",
       "verified": true
     },
     {
-      "url": "https://insidehighered.com/news/quick-takes/2026/12/10/key-podcast-ai-and-early-career-jobs",
+      "url": "https://insidehighered.com/opinion/columns/online-trending-now/2026/09/16/big-school-districts-pause-ai-access-school",
       "link_status": "ok",
       "http_status": 200,
       "redirect_url": "",
       "verified": true
     },
     {
-      "url": "https://insidehighered.com/news/student-success/academic-life/2026/12/16/suny-moves-protect-learning-ai-era",
+      "url": "https://learningro.com/",
       "link_status": "ok",
       "http_status": 200,
-      "redirect_url": "",
-      "verified": true
-    },
-    {
-      "url": "https://insidehighered.com/opinion/columns/online-trending-now/2026/07/15/what-if-us-government-owned-stock-ai-companies",
-      "link_status": "ok",
-      "http_status": 200,
-      "redirect_url": "",
-      "verified": true
-    },
-    {
-      "url": "https://insidehighered.com/opinion/columns/online-trending-now/2026/09/02/time-plan-and-prepare-students-and-colleagues-ai",
-      "link_status": "ok",
-      "http_status": 200,
-      "redirect_url": "",
-      "verified": true
-    },
-    {
-      "url": "https://insidehighered.com/opinion/columns/online-trending-now/2026/09/30/ai-recursive-self-improvement-without-review-and",
-      "link_status": "ok",
-      "http_status": 200,
-      "redirect_url": "",
-      "verified": true
-    },
-    {
-      "url": "https://insidehighered.com/opinion/views/2026/07/30/law-schools-are-asking-wrong-question-about-ai-opinion",
-      "link_status": "ok",
-      "http_status": 200,
-      "redirect_url": "",
-      "verified": true
-    },
-    {
-      "url": "https://insidehighered.com/opinion/views/2026/09/29/ai-slop-coming-university-library-near-you-opinion",
-      "link_status": "ok",
-      "http_status": 200,
-      "redirect_url": "",
-      "verified": true
-    },
-    {
-      "url": "https://insidehighered.com/opinion/views/2026/10/09/ai-invasion-has-come-mathematics-opinion",
-      "link_status": "ok",
-      "http_status": 200,
-      "redirect_url": "",
-      "verified": true
-    },
-    {
-      "url": "https://khanacademy.org/college-careers-more/ai-for-education/x68ea37461197a514%3Aai-our-lives",
-      "link_status": "ok",
-      "http_status": 200,
-      "redirect_url": "",
-      "verified": true
-    },
-    {
-      "url": "https://learn.microsoft.com/en-us/training/educator-center/topics/ai-for-education",
-      "link_status": "ok",
-      "http_status": 206,
       "redirect_url": "",
       "verified": true
     },
@@ -651,27 +504,6 @@
       "error": "read ECONNRESET"
     },
     {
-      "url": "https://microsoft.com/en-us/corporate-responsibility/digital-skills/ai-skills-for-educators",
-      "link_status": "ok",
-      "http_status": 206,
-      "redirect_url": "",
-      "verified": true
-    },
-    {
-      "url": "https://microsoft.com/en-us/education/blog/2025/12/unlock-ai-learning-with-hour-of-ai-for-computer-science-education-week",
-      "link_status": "ok",
-      "http_status": 200,
-      "redirect_url": "",
-      "verified": true
-    },
-    {
-      "url": "https://microsoft.com/en-us/education/blog/2026/01/introducing-microsoft-innovations-and-programs-to-support-ai-powered-teaching-and-learning",
-      "link_status": "ok",
-      "http_status": 200,
-      "redirect_url": "",
-      "verified": true
-    },
-    {
       "url": "https://microsoft.com/en-us/education/blog/2026/02/safer-internet-day-2026-helping-students-become-ai%e2%80%91aware-safe-and-smart-online",
       "link_status": "broken",
       "http_status": 404,
@@ -679,7 +511,14 @@
       "verified": false
     },
     {
-      "url": "https://microsoft.com/en-us/education/blog/2026/12/expanding-the-impact-of-ai-in-k12-education",
+      "url": "https://microsoft.com/en-us/education/blog/2026/04/whats-new-in-the-microsoft-education-ai-toolkit",
+      "link_status": "ok",
+      "http_status": 200,
+      "redirect_url": "",
+      "verified": true
+    },
+    {
+      "url": "https://microsoft.com/en-us/education/blog/2026/05/study-and-learn-ai-built-for-your-student",
       "link_status": "ok",
       "http_status": 200,
       "redirect_url": "",
@@ -699,73 +538,136 @@
       "http_status": "",
       "redirect_url": "",
       "verified": false,
-      "error": "connect ETIMEDOUT 123.125.16.227:443"
+      "error": "connect ETIMEDOUT 123.125.16.229:443"
     },
     {
-      "url": "https://techlearning.com/learning/classroom-tools/what-is-tutor-ai-and-how-can-i-use-it-to-teach",
+      "url": "https://techlearning.com/learning/leadership/using-an-ai-skills-jam-and-ai-summits-to-showcase-innovation",
       "link_status": "ok",
       "http_status": 206,
       "redirect_url": "",
       "verified": true
     },
     {
-      "url": "https://techlearning.com/learning/leadership/portrait-of-a-graduate-in-the-ai-age",
+      "url": "https://techlearning.com/technology/ai/10-books-for-your-ai-reading-list",
       "link_status": "ok",
       "http_status": 206,
       "redirect_url": "",
       "verified": true
     },
     {
-      "url": "https://techlearning.com/technology/ai/before-you-bring-ai-into-the-classroom-ask-these-5-questions",
+      "url": "https://techlearning.com/technology/ai/ai-and-student-wellbeing-5-takeaways-from-common-sense-medias-new-course",
       "link_status": "ok",
       "http_status": 206,
       "redirect_url": "",
       "verified": true
     },
     {
-      "url": "https://techlearning.com/technology/ai/everyone-hates-ai-where-did-schools-go-wrong",
+      "url": "https://techlearning.com/technology/ai/beyond-chatgpt-5-ways-teachers-can-use-rag-to-help-students-find-better-information",
       "link_status": "ok",
       "http_status": 206,
       "redirect_url": "",
       "verified": true
     },
     {
-      "url": "https://techlearning.com/technology/ai/how-to-use-ai-to-improve-your-presentations",
+      "url": "https://techlearning.com/technology/ai/teaching-with-sesame-the-ai-voice-assistant",
       "link_status": "ok",
       "http_status": 206,
       "redirect_url": "",
       "verified": true
     },
     {
-      "url": "https://techlearning.com/technology/ai/schools-are-fighting-google-over-ai-where-are-the-school-librarians",
-      "link_status": "ok",
-      "http_status": 206,
-      "redirect_url": "",
-      "verified": true
-    },
-    {
-      "url": "https://techlearning.com/technology/ai/using-lime-to-teach-how-ai-functions",
-      "link_status": "ok",
-      "http_status": 206,
-      "redirect_url": "",
-      "verified": true
-    },
-    {
-      "url": "https://the74million.org/article/as-google-ties-search-to-ai-districts-search-for-ways-to-escape",
+      "url": "https://the74million.org/article/ai-back-to-school-night-anxious-parents-nervous-teachers-and-chill-coaches",
       "link_status": "ok",
       "http_status": 200,
       "redirect_url": "",
       "verified": true
     },
     {
-      "url": "https://the74million.org/article/balancing-precision-learning-and-agency-in-schools-in-the-age-of-ai",
+      "url": "https://the74million.org/article/ai-tutors-not-yet-a-replacement-for-humans-research-says",
       "link_status": "ok",
       "http_status": 200,
       "redirect_url": "",
       "verified": true
     },
     {
-      "url": "https://the74million.org/article/under-ai-bans-students-with-disabilities-could-suffer",
+      "url": "https://the74million.org/article/as-ai-advances-student-voice-must-keep-pace",
+      "link_status": "ok",
+      "http_status": 200,
+      "redirect_url": "",
+      "verified": true
+    },
+    {
+      "url": "https://the74million.org/article/can-hard-fun-ai-proof-classrooms",
+      "link_status": "ok",
+      "http_status": 200,
+      "redirect_url": "",
+      "verified": true
+    },
+    {
+      "url": "https://the74million.org/article/finale-takeaways-from-a-season-of-ai-in-education",
+      "link_status": "ok",
+      "http_status": 200,
+      "redirect_url": "",
+      "verified": true
+    },
+    {
+      "url": "https://the74million.org/article/gates-foundation-bets-on-credentials-ai-to-reach-students-before-2045-sunset",
+      "link_status": "ok",
+      "http_status": 200,
+      "redirect_url": "",
+      "verified": true
+    },
+    {
+      "url": "https://the74million.org/article/google-to-pay-1-billion-let-parents-and-schools-turn-off-ai-in-search",
+      "link_status": "ok",
+      "http_status": 200,
+      "redirect_url": "",
+      "verified": true
+    },
+    {
+      "url": "https://the74million.org/article/governors-must-act-quickly-on-ai-in-schools",
+      "link_status": "ok",
+      "http_status": 200,
+      "redirect_url": "",
+      "verified": true
+    },
+    {
+      "url": "https://the74million.org/article/homework-artificial-intelligence-cheating",
+      "link_status": "ok",
+      "http_status": 200,
+      "redirect_url": "",
+      "verified": true
+    },
+    {
+      "url": "https://the74million.org/article/how-ai-is-forcing-us-to-rethink-the-high-school-experience",
+      "link_status": "ok",
+      "http_status": 200,
+      "redirect_url": "",
+      "verified": true
+    },
+    {
+      "url": "https://the74million.org/article/in-the-age-of-ai-everyone-should-be-hiring-theater-kids",
+      "link_status": "ok",
+      "http_status": 200,
+      "redirect_url": "",
+      "verified": true
+    },
+    {
+      "url": "https://the74million.org/article/lasting-human-connection-across-the-globe-beat-ai-every-time",
+      "link_status": "ok",
+      "http_status": 200,
+      "redirect_url": "",
+      "verified": true
+    },
+    {
+      "url": "https://the74million.org/article/leaders-linked-to-ai-powered-alpha-school-plan-expansion-using-education-tax-credits",
+      "link_status": "ok",
+      "http_status": 200,
+      "redirect_url": "",
+      "verified": true
+    },
+    {
+      "url": "https://the74million.org/article/more-than-half-of-georgia-teachers-now-use-artificial-intelligence-to-prepare-for-class",
       "link_status": "ok",
       "http_status": 200,
       "redirect_url": "",
@@ -827,35 +729,133 @@
       "verified": false
     },
     {
-      "url": "https://youtube.com/shorts/0gOFhnl_ZMg",
+      "url": "https://youtube.com/watch?v=8n4oUB1-YCE",
       "link_status": "ok",
       "http_status": 200,
       "redirect_url": "",
       "verified": true
     },
     {
-      "url": "https://youtube.com/watch?v=hrP01_RBEIg",
+      "url": "https://youtube.com/watch?v=8y_wcf8XrmQ",
       "link_status": "ok",
       "http_status": 200,
       "redirect_url": "",
       "verified": true
     },
     {
-      "url": "https://youtube.com/watch?v=MJ82V1pHF94",
+      "url": "https://youtube.com/watch?v=cNnbbPD6dos",
       "link_status": "ok",
       "http_status": 200,
       "redirect_url": "",
       "verified": true
     },
     {
-      "url": "https://youtube.com/watch?v=RRcqPA0d1X4",
+      "url": "https://youtube.com/watch?v=d1867zlRIv4",
       "link_status": "ok",
       "http_status": 200,
       "redirect_url": "",
       "verified": true
     },
     {
-      "url": "https://youtube.com/watch?v=w0EPy-7YxRc",
+      "url": "https://youtube.com/watch?v=DItoBftt3JI",
+      "link_status": "ok",
+      "http_status": 200,
+      "redirect_url": "",
+      "verified": true
+    },
+    {
+      "url": "https://youtube.com/watch?v=ehQ293YPm4w",
+      "link_status": "ok",
+      "http_status": 200,
+      "redirect_url": "",
+      "verified": true
+    },
+    {
+      "url": "https://youtube.com/watch?v=g9-v4jLTzY0",
+      "link_status": "ok",
+      "http_status": 200,
+      "redirect_url": "",
+      "verified": true
+    },
+    {
+      "url": "https://youtube.com/watch?v=jPVKRvJY4GU",
+      "link_status": "ok",
+      "http_status": 200,
+      "redirect_url": "",
+      "verified": true
+    },
+    {
+      "url": "https://youtube.com/watch?v=k2cAm1PfuTU",
+      "link_status": "ok",
+      "http_status": 200,
+      "redirect_url": "",
+      "verified": true
+    },
+    {
+      "url": "https://youtube.com/watch?v=mQYb02h3Sjo",
+      "link_status": "ok",
+      "http_status": 200,
+      "redirect_url": "",
+      "verified": true
+    },
+    {
+      "url": "https://youtube.com/watch?v=Q8wl2YDlJVQ",
+      "link_status": "ok",
+      "http_status": 200,
+      "redirect_url": "",
+      "verified": true
+    },
+    {
+      "url": "https://youtube.com/watch?v=QluNMHOMzgU",
+      "link_status": "ok",
+      "http_status": 200,
+      "redirect_url": "",
+      "verified": true
+    },
+    {
+      "url": "https://youtube.com/watch?v=R5tJ9w01zA8",
+      "link_status": "ok",
+      "http_status": 200,
+      "redirect_url": "",
+      "verified": true
+    },
+    {
+      "url": "https://youtube.com/watch?v=rfImrGsMsX0",
+      "link_status": "ok",
+      "http_status": 200,
+      "redirect_url": "",
+      "verified": true
+    },
+    {
+      "url": "https://youtube.com/watch?v=SAIHzkVz_tg",
+      "link_status": "ok",
+      "http_status": 200,
+      "redirect_url": "",
+      "verified": true
+    },
+    {
+      "url": "https://youtube.com/watch?v=tck_1l_yqxA",
+      "link_status": "ok",
+      "http_status": 200,
+      "redirect_url": "",
+      "verified": true
+    },
+    {
+      "url": "https://youtube.com/watch?v=tjLBKX_7irw",
+      "link_status": "ok",
+      "http_status": 200,
+      "redirect_url": "",
+      "verified": true
+    },
+    {
+      "url": "https://youtube.com/watch?v=w3w8Qks9N7c",
+      "link_status": "ok",
+      "http_status": 200,
+      "redirect_url": "",
+      "verified": true
+    },
+    {
+      "url": "https://youtube.com/watch?v=ZiPB_Jl_h8I",
       "link_status": "ok",
       "http_status": 200,
       "redirect_url": "",
